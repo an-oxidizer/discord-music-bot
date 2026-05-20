@@ -1,0 +1,24 @@
+[project]
+name = "discord-music-bot"
+version = "0.1.0"
+description = "A modern Discord bot for voice channel music streaming."
+authors = [
+    {name = "СаняSigmaGucci",email = "x0901050@gmail.com"}
+]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "discord-py[voice] (>=2.7.1,<3.0.0)",
+    "python-dotenv (>=1.2.2,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "ruff (>=0.15.13,<0.16.0)"
+]
